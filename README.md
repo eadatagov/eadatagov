@@ -2,7 +2,7 @@
 
 ### Data Governance Specialist | CDMP Associate | DataGovOps Enthusiast
 
-Soy un **Analista de Gobierno de Datos** con más de 3 años de experiencia implementando marcos de trabajo **DAMA-DMBOK** en sectores críticos como **Banca, Seguros y Consumo Masivo**. Mi enfoque actual integra la gobernanza tradicional con metodologías ágiles (**DataOps**) para maximizar el valor del activo de información.
+Soy un **Analista de Gobierno de Datos** con más de 4 años de experiencia implementando marcos de trabajo **DAMA-DMBOK** en sectores críticos como **Banca, Seguros y Consumo Masivo**. Mi enfoque actual integra la gobernanza tradicional con metodologías ágiles (**DataOps**) para maximizar el valor del activo de información.
 
 ---
 
@@ -39,7 +39,7 @@ Soy un **Analista de Gobierno de Datos** con más de 3 años de experiencia impl
 ## 🎓 Education & Certifications
 
 * **Certified Data Management Professional (CDMP) - Associate** | DAMA International.
-* **Bachiller en Ingeniería Industrial (En curso)** | UPC.
+* **Bachiller en Ingeniería de Producción Industrial (En curso)** | ESST SENATI.
 * **Técnico Profesional en Administración Industrial** | SENATI.
 
 ---
@@ -51,6 +51,6 @@ Soy un **Analista de Gobierno de Datos** con más de 3 años de experiencia impl
 
 ---
 
-### 📊 GitHub Stats
+<!-- ### 📊 GitHub Stats
 ![Edgalo's GitHub stats](https://github-readme-stats.vercel.app/api?username=edgalo&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=edgalo&layout=compact&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=edgalo&layout=compact&theme=radical) -->
